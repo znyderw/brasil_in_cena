@@ -43,22 +43,6 @@ assets/img, audio/    imagens e áudios
 scripts/              script Python de atualização das notícias
 ```
 
-## Como rodar localmente
-
-O site é estático. Basta servir a pasta:
-
-```bash
-python -m http.server 8000
-```
-
-Depois abra http://localhost:8000. No Windows também dá para usar o `server.ps1`.
-
-Para atualizar as notícias manualmente:
-
-```bash
-python scripts/sync_noticias.py
-```
-
 ## Licença
 
 Todos os direitos reservados. Veja [LICENSE](LICENSE).
